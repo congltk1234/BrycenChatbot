@@ -59,6 +59,9 @@ https://github.com/congltk1234/BrycenChatbot/assets/73183412/ff0f6ee4-48af-4bad-
 <h4><details>
 <summary>Summarize Screen</summary>
 
+
+![Summarize Screen UI](https://github.com/congltk1234/BrycenChatbot/assets/73183412/94edaa5e-78aa-4017-9d25-5829fa3d8ca3)
+
 |Summarize|View File|Question Suggest|
 |--|--|--|
 |Support Files<br>Document:`txt, pdf, docx`<br>Audio:`mp3, wav, mpga, mpeg`|Can view <br>`pdf, docx, txt`|Generate Related questions<br> about the document |
